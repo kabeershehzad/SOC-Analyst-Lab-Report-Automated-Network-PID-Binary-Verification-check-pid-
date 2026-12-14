@@ -18,4 +18,4 @@ When you give it a Process ID (PID) from netstat, it shows three things:
 
 ## Full Lab Report (With Screenshots)
 I put all my screenshots, command outputs, and testing steps in one PDF file here:
-- [View SOC Lab Report (PDF)](./SOC-Lab-Report-check-pid.pdf)
+- [View SOC Lab Report (PDF)](https://github.com/kabeershehzad/SOC-Analyst-Lab-Report-Automated-Network-PID-Binary-Verification-check-pid-/blob/main/SOC%20Analyst%20Lab%20Report_%20Automated%20Network%20PID%20%26%20Binary%20Verification%20(check-pid).pdf)
